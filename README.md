@@ -100,10 +100,9 @@ graph TD
     class nic hard
 
     class filealloc easy
-    class thread,mlfq,allocproc medium
-    class alarm hard
+    class thread,mlfq,allocproc,alarm medium
 
     class pteprint free
-    class cow,lazyalloc,shmem medium
-    class aslr,swap,hugepage hard
+    class cow,lazyalloc,shmem,hugepage medium
+    class aslr,swap hard
 ```
