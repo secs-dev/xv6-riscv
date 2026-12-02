@@ -64,16 +64,15 @@ graph TD
     filealloc --> mlfq
     filealloc --> allocproc
     shmem --> thread
-    cow --> alarm
 
     intro --> filealloc
     intro --> pteprint
     pteprint --> aslr
     pteprint --> shmem
-    pteprint --> cow
-    cow --> hugepage
-    cow --> lazyalloc
-    cow --> swap
+    pteprint --> lazyalloc
+    lazyalloc --> hugepage
+    lazyalloc --> cow
+    lazyalloc --> swap
 
     ext ~~~ filealloc
     ext ~~~ pteprint
@@ -102,7 +101,7 @@ graph TD
     class filealloc easy
     class thread,mlfq,allocproc,alarm medium
 
-    class pteprint free
-    class cow,lazyalloc,shmem,hugepage medium
+    class pteprint,lazyalloc free
+    class cow,shmem,hugepage medium
     class aslr,swap hard
 ```
