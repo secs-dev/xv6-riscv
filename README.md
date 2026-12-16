@@ -95,7 +95,6 @@ graph TD
     class intro free
     class backtrace,halt easy
     class flamegraph medium
-    
     class shebang,symlink medium
     class memorymap medium
     class ext hard
