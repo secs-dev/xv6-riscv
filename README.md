@@ -56,6 +56,8 @@ graph TD
     intro --> shebang
     intro --> symlink
     intro --> ext
+    intro --> memorymap
+    memorymap --> filealloc
 
     vscode --> intro
     intro --> backtrace
@@ -93,8 +95,9 @@ graph TD
     class intro free
     class backtrace,halt easy
     class flamegraph medium
-
+    
     class shebang,symlink medium
+    class memorymap medium
     class ext hard
 
     class nic hard
