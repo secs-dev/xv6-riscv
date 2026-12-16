@@ -44,6 +44,7 @@ graph TD
         lazyalloc["<a href='https://github.com/secs-dev/xv6-riscv/blob/main/doc/lab/lazyalloc.md' style='color:black;'>Ленивая аллокация</a>"]
         hugepage["<a href='https://github.com/secs-dev/xv6-riscv/blob/main/doc/lab/hugepage.md' style='color:black;'>Большие страницы</a>"]
         aslr["<a href='https://github.com/secs-dev/xv6-riscv/blob/main/doc/lab/aslr.md' style='color:black;'>ASLR</a>"]
+        memorymap["<a href='https://github.com/YushisNoN/xv6-riscv/blob/main/doc/lab/physmap.md' style='color:black;'>Динамическое определение памяти</a>"]
     end
 
     start --> repo
